@@ -1,7 +1,6 @@
 public class Customer {
     private String name;
     private Vehicle vehicle;
-
     public Customer(String name , Vehicle vehicle){
         this.name = name;
         this.vehicle = vehicle;
